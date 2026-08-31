@@ -1,0 +1,6 @@
+#Deployment
+##https://hexo.io/docs/one-command-deployment.html
+deploy:
+  type: git
+  repo: https://github.com/CHI-KEKE/journal.git
+  branch: master
