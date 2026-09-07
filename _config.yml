@@ -100,6 +100,29 @@ ignore:
 ## Themes: https://hexo.io/themes/
 theme: butterfly
 
+# Butterfly theme overrides shared with Hexo-mind
+theme_config:
+  favicon: /img/kiwibird.png
+  avatar:
+    img: https://i.imgur.com/q4xr50n.png
+    effect: false
+  disable_top_img: false
+  index_img: https://i.imgur.com/86eENHu.png
+  default_top_img: https://i.imgur.com/86eENHu.png
+  archive_img: https://i.imgur.com/E8xaYmg.png
+  category_img: https://i.imgur.com/UgoawaH.png
+  category_per_img: https://i.imgur.com/UgoawaH.png
+  cover:
+    index_enable: true
+    aside_enable: true
+    archives_enable: true
+    position: left
+    default_cover:
+      - https://i.imgur.com/f2eWUWv.png
+  background: '#fcf8e8'
+  footer_img: true
+  footer_bg: https://i.imgur.com/yZlXwed.png
+
 
 # 留言區
 envelope_comment:
